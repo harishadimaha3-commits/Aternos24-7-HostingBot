@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "shadowswordsmc.aternos.me",
+    "port":  21248,
     "version": "",
     "try-creative": false
   },
